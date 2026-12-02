@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>未雨 · 使用说明</title>
+<meta name="description" content="未雨蓝牙胎压监测 App 完整使用说明：绑定传感器、切换车辆、停车寻车、报警设置与常见问题。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <img src="images/logo.png" alt="未雨">
+    <div class="t">未雨 · 使用说明</div>
+    <a class="home" href="https://wy-01.github.io/weiyu-site/">联系客服 →</a>
+  </div>
+</div>
+
+<div class="navbar">
+  <div class="navbar-inner">
+    <a href="#start">开始使用</a>
+    <a href="#bind">绑定传感器</a>
+    <a href="#cars">切换车辆</a>
+    <a href="#parking">停车寻车</a>
+    <a href="#alert">报警提醒</a>
+    <a href="#settings">常用设置</a>
+    <a href="#faq">常见问题</a>
+  </div>
+</div>
+
+<div class="hero">
+  <h1>未雨 · 使用说明</h1>
+  <p>装上传感器，手机实时看胎压、温度、电量，异常自动报警</p>
+</div>
+
+<div class="wrap">
+
+<h2 class="sec" id="start">一、开始使用</h2>
+<div class="card">
+  <ol class="steps">
+    <li>把传感器拧到轮胎<b>气门嘴</b>上（拧紧即可）</li>
+    <li>手机安装并打开「<b>未雨</b>」，按提示输入<b>激活码</b>（激活码随传感器硬件附赠；找不到请联系客服）</li>
+    <li>进入主界面——底部三个页签：<b>车况</b>（实时数据）、<b>趋势</b>（历史曲线）、<b>我的</b>（全部设置）</li>
+  </ol>
+  <div class="tip">请确保手机<b>蓝牙已开启</b>，App 首页会自动开始扫描传感器。</div>
+</div>
+
+<h2 class="sec" id="bind">二、绑定传感器</h2>
+<div class="card">
+  <ol class="steps">
+    <li>打开 App 首页，顶部显示「<b>正在扫描传感器</b>」</li>
+    <li>点对应轮位的「<b>去绑定</b>」按钮</li>
+    <li>在弹出的列表里<b>选中你的传感器</b>（按编号/信号强度区分）→ 绑定完成</li>
+    <li>四个轮位重复以上步骤；绑定成功的轮位会<b>实时显示胎压数据</b></li>
+  </ol>
+  <figure>
+    <img src="images/u-home.png" alt="首页绑定界面">
+    <figcaption>首页 · 点击轮位「去绑定」</figcaption>
+  </figure>
+  <div class="tip">换轮胎、调整轮位：<b>我的 → 车辆与设备 → 设备管理</b>，可解绑后重新绑定。</div>
+</div>
+
+<h2 class="sec" id="cars">三、切换车辆</h2>
+<div class="card">
+  <ul>
+    <li>首页顶部「<b>我的车</b>」下拉框：<b>轻点即切换</b>已有车辆</li>
+    <li>添加/管理车辆：<b>我的 → 车辆与设备 → 车辆管理</b>（支持四轮 / 六轮车型）</li>
+    <li>每台车独立绑定各自的传感器，互不干扰</li>
+  </ul>
+  <figure>
+    <img src="images/u-vehicles.png" alt="车辆与设备">
+    <figcaption>车辆与设备 · 管理车辆与传感器</figcaption>
+  </figure>
+</div>
+
+<h2 class="sec" id="parking">四、停车寻车</h2>
+<div class="card">
+  <h3>手动保存</h3>
+  <p>我的 → 停车与寻车 → 点底部「<b>保存当前停车位置</b>」即可。</p>
+
+  <h3>自动记录（任选一种）</h3>
+  <ul>
+    <li><b>NFC 标签</b>：点「添加寻车方式」→ 选「NFC 停车位置」→「绑定 NFC 标签」→ 手机贴近标签完成绑定。以后每次停车<b>碰一下标签</b>即自动记录</li>
+    <li><b>车机蓝牙</b>：点「添加寻车方式」→ 选「蓝牙断开位置」→ 在卡片「更多」里选择你的车载蓝牙。以后<b>熄火断开</b>即自动记录</li>
+  </ul>
+
+  <h3>查看与删除</h3>
+  <ul>
+    <li>卡片显示最近一次停车位置，点「<b>导航到此位置</b>」直接导航</li>
+    <li>右上角「<b>全部历史</b>」查看所有记录</li>
+    <li><b>左滑卡片</b>可删除单条记录</li>
+  </ul>
+  <figure>
+    <img src="images/u-parking.png" alt="停车与寻车">
+    <figcaption>停车与寻车 · 记录与导航</figcaption>
+  </figure>
+</div>
+
+<h2 class="sec" id="alert">五、报警怎么看</h2>
+<div class="card">
+  <ul>
+    <li>胎压/温度<b>异常</b>时，首页顶部出现<b>红色横幅</b>，点进去看详情</li>
+    <li>历史报警：<b>我的 → 报警与记录</b>（支持只看未读，记录保留 1 年）</li>
+    <li>报警会通过<b>声音、震动、弹窗</b>提醒（可在设置里开关）</li>
+  </ul>
+  <figure>
+    <img src="images/u-alerts.png" alt="报警与记录">
+    <figcaption>报警与记录 · 一目了然</figcaption>
+  </figure>
+</div>
+
+<h2 class="sec" id="settings">六、常用设置</h2>
+<div class="card">
+  <p>入口：<b>我的 → 显示与通知</b></p>
+  <ul>
+    <li><b>压力单位</b>：Bar / PSI / kPa　|　<b>温度单位</b>：℃ / ℉</li>
+    <li><b>报警阈值</b>：低压 / 高压 / 高温，按车型需要调整</li>
+    <li><b>通知方式</b>：声音、震动、弹窗提醒</li>
+    <li><b>主题颜色</b>：跟随系统 / 深色 / 浅色</li>
+    <li><b>语言</b>：跟随系统 / 简体中文 / English</li>
+  </ul>
+  <figure>
+    <img src="images/u-display.png" alt="显示与通知">
+    <figcaption>显示与通知 · 所有偏好都在这里</figcaption>
+  </figure>
+</div>
+
+<h2 class="sec" id="faq">七、常见问题</h2>
+
+<details>
+  <summary>绑定传感器时搜不到设备？</summary>
+  <div class="ans">1）确认传感器已拧上气门嘴（离开轮胎的传感器会休眠）；2）手机蓝牙已开启、距离传感器 2 米内；3）下拉刷新或退出 App 重进；4）仍搜不到请把传感器编号发客服协助排查。</div>
+</details>
+
+<details>
+  <summary>某个轮位显示 0.0 或"未更新"？</summary>
+  <div class="ans">该轮位传感器可能休眠或离车太远。拧紧传感器、车辆附近等待 1-2 分钟；长时间不更新时 App 会显示上次读数并标注时间。若持续无数据，请在「设备管理」里解绑后重新绑定。</div>
+</details>
+
+<details>
+  <summary>激活码无效 / 提示已过期？</summary>
+  <div class="ans">激活码与设备绑定、生成后约 30 分钟内有效。请核对输入无误（不区分大小写）；过期请把<b>设备码</b>发客服重新生成。换了新手机也需要重新激活（设备码会变）。</div>
+</details>
+
+<details>
+  <summary>NFC 碰一碰没反应？</summary>
+  <div class="ans">1）确认标签已绑定（停车与寻车 → NFC 卡片「更多」）；2）手机 NFC 已开启；3）解锁屏幕后贴近标签（锁屏/黑屏时系统可能不读标签）；4）部分手机需在系统设置里允许「未雨」的后台弹出权限，才能贴完自动记录。</div>
+</details>
+
+<details>
+  <summary>停车记录准确吗？数据会上传吗？</summary>
+  <div class="ans">停车位置由手机定位获取（地下车库信号弱时会有偏差，记录会标注精度）。所有数据<b>仅保存在手机本地</b>，不联网、不上传、不收集个人信息；删除 App 即清空。</div>
+</details>
+
+<details>
+  <summary>数据能保留多久？</summary>
+  <div class="ans">胎压/温度历史读数保留 90 天，报警记录保留 1 年，停车记录长期保留（可手动删除）；超期由 App 自动清理。</div>
+</details>
+
+<div class="contact">
+  <h3>还有问题？联系我们</h3>
+  <a href="mailto:weiyu.tpms@outlook.com">weiyu.tpms@outlook.com</a>
+  <p>1-2 个工作日内回复 · 激活码、售后、传感器问题都找我们</p>
+</div>
+
+<footer>
+  <a href="https://wy-01.github.io/weiyu-site/">支持中心</a> ·
+  <a href="https://wy-01.github.io/weiyu-site/privacy.html">隐私政策</a><br>
+  © 2026 未雨工作室
+</footer>
+
+</div>
+</body>
+</html>
